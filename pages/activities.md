@@ -8,6 +8,35 @@ permalink: /activities/
 
 En el Laboratorio organizamos distintas actividades relacionadas con la investigación y la docencia, que mostramos a continuación. El listado puede no estar actualizado, en cuyo caso pregúntanos directamente.
 
+<ul>
+  <li style="margin-bottom: 1em;">
+    <strong>Charlas organizadas por el Centro DCNC de la URJC</strong>.
+    <em>11 de diciembre de 2026</em>.
+    Aulario III, Aula Magna 203 (URJC).
+
+    <div style="margin-top: 0.5em;">
+      <strong>12:00–13:00:</strong>
+      José Luis Esteban Sánchez-Marín.
+      <a href="/assets/docs/Jose_Esteban.pdf"
+         target="_blank" rel="noopener noreferrer">
+        <em>Deshojando la margarita: o ¿cuánto podemos
+        enrevesar la más sencilla de las decisiones?</em>
+      </a>
+    </div>
+
+    <div style="margin-top: 0.5em;">
+      <strong>13:00–14:00:</strong>
+      Fernando Blasco Contreras.
+      <a href="/assets/docs/Fernando_Blasco.pdf"
+         target="_blank" rel="noopener noreferrer">
+        <em>Códigos ocultos en la baraja:
+        fundamentos matemáticos de la cartomagia.</em>
+      </a>
+    </div>
+  </li>
+</ul>
+
+
 
 ### Reuniones de trabajo periódicas:
 
