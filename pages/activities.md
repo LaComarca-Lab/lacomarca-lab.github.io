@@ -8,8 +8,11 @@ permalink: /activities/
 
 En el Laboratorio organizamos distintas actividades relacionadas con la investigación y la docencia, que mostramos a continuación. El listado puede no estar actualizado, en cuyo caso pregúntanos directamente.
 
-</ul>
-    ### Charlas organizadas por el Centro DCNC de la URJC
+### Charlas y conferencias
+
+<ul>
+  <li style="margin-bottom: 1em;">
+    <strong>Charlas organizadas por el Centro DCNC de la URJC</strong>.
     <em>11 de diciembre de 2026</em>.
     Aulario III, Aula Magna 203 (URJC).
 
@@ -34,7 +37,6 @@ En el Laboratorio organizamos distintas actividades relacionadas con la investig
     </div>
   </li>
 </ul>
-
 
 
 ### Reuniones de trabajo periódicas:
